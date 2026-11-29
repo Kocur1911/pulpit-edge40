@@ -1,7 +1,7 @@
 # Pulpit
 
-Instalator launchera **Pulpit 1.1** na Motorola Edge 40.
+Instalator launchera **Pulpit 1.2** na Motorola Edge 40.
 
-[Pobierz Pulpit-Edge40-v1.1-debug-signed.apk](https://github.com/Kocur1911/pulpit-edge40/releases/download/v1.1/Pulpit-Edge40-v1.1-debug-signed.apk)
+[Pobierz Pulpit-Edge40-v1.2-debug-signed.apk](https://github.com/Kocur1911/pulpit-edge40/releases/download/v1.2/Pulpit-Edge40-v1.2-debug-signed.apk)
 
-Wchodzi nad wersją 1. Na ekranie głównym jest pętla Śmierci na kościstym koniu i siatka ikon 5×6.
+Wchodzi nad wersjami 1 i 1.1. Dwa ekrany główne, motyw czaszek z ustawieniami wyglądu i pętla Śmierci na kościstym koniu.

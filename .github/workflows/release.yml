@@ -13,8 +13,8 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          cat parts/apk.part.* | base64 -d > Pulpit-Edge40-v1.1-debug-signed.apk
-          test "$(stat -c%s Pulpit-Edge40-v1.1-debug-signed.apk)" -eq 11670934
-          gh release create v1.1 Pulpit-Edge40-v1.1-debug-signed.apk \
-            --title "Pulpit 1.1" \
-            --notes "Instalator launchera Pulpit 1.1 na Motorola Edge 40. Wchodzi nad wersją 1."
+          cat parts/apk.part.* | base64 -d > Pulpit-Edge40-v1.2-debug-signed.apk
+          test "$(stat -c%s Pulpit-Edge40-v1.2-debug-signed.apk)" -eq 11679126
+          gh release create v1.2 Pulpit-Edge40-v1.2-debug-signed.apk \
+            --title "Pulpit 1.2" \
+            --notes "Instalator launchera Pulpit 1.2 na Motorola Edge 40. Wchodzi nad wersjami 1 i 1.1."
