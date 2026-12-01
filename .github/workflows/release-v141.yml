@@ -1,0 +1,21 @@
+name: Assemble release v1.4.1
+on:
+  workflow_dispatch:
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble APK and create release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          cat parts-v141/apk.part.* | base64 -d > Pulpit-Edge40-v1.4.1-debug-signed.apk
+          test "$(stat -c%s Pulpit-Edge40-v1.4.1-debug-signed.apk)" -eq 11691414
+          echo "1d733f386ee1467bc4f08b9e53cfd9ef55291e59d327a506848e997ae6b6ef22  Pulpit-Edge40-v1.4.1-debug-signed.apk" | sha256sum -c -
+          gh release create v1.4.1 Pulpit-Edge40-v1.4.1-debug-signed.apk \
+            --title "Pulpit 1.4.1" \
+            --notes "Pulpit 1.4.1 - poprawka awarii po sekundzie od startu (ikony czaszek); dok Telefon, Wiadomosci, Messenger, Kontakty, Aparat; bez pustych pol; ten sam podpis, instaluje sie na wierzch."
